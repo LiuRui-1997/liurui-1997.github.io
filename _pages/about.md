@@ -31,7 +31,7 @@ For a list of my publications, please visit my [Google Scholar]({{ site.author.g
 
 ## 💼 Work Experience
 
-- *2026.07 - Present* **Associate Professor**, Southwest University of Science and Technology, Mianyang, China
+- *2026.07 - Present*: **Associate Professor**, Southwest University of Science and Technology, Mianyang, China
 
 
 # 🔥 News
@@ -59,14 +59,12 @@ For a list of my publications, please visit my [Google Scholar]({{ site.author.g
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 
 # 📖 Educations
-- **Ph.D. in Mechanical Engineering**, Chongqing University, Chongqing, China · Sep 2022 – Jun 2026
-  - **Visiting Ph.D. Student in Mechanical Engineering**, Western University, London, Ontario, Canada · Jan 2025 – Dec 2025  
-    Conducted doctoral research under the supervision of Prof. Min Xia as part of a joint training program.
+- *2022.09 - 2026.06*  **Ph.D. in Mechanical Engineering**, Chongqing University, Chongqing, China (Supervisor: [Prof. Wenbin Huang]([https://example.com](https://faculty.cqu.edu.cn/WenbinHuang/zh_CN/index/367659/list/index.htm)) and [Prof. Xiaoxi Ding]([https://example.com](https://faculty.cqu.edu.cn/dingxiaoxi/zh_CN/index.htm)))
+  - *2025.01 - 2025.12*  **Visiting Ph.D. Student in Mechanical Engineering**, Western University, London, Ontario, Canada (Supervisor: [Prof. Xia Min]([https://example.com](https://www.eng.uwo.ca/mechanical//faculty/xia_m/index.html)
 
-- **Master’s Degree in Mechanical Engineering**, Chongqing University, Chongqing, China · Sep 2020 – Jun 2022  
-  Admitted by recommendation without the graduate entrance examination (top 2% of the undergraduate cohort).
+- *2020.09 - 2022.06*  **Master’s Degree in Mechanical Engineering**, Chongqing University, Chongqing, China (Supervisor: [Prof. Xiaoxi Ding]([https://example.com](https://faculty.cqu.edu.cn/dingxiaoxi/zh_CN/index.htm))
 
-- **Bachelor’s Degree in Mechanical Design, Manufacturing and Automation**, Southwest University of Science and Technology, Mianyang, China · Sep 2016 – Jun 2020
+- *2016.09 - 2020.06*  **Bachelor’s Degree in Mechanical Design, Manufacturing and Automation**, Southwest University of Science and Technology, Mianyang, China
 
 # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
