@@ -17,9 +17,21 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+**Rui Liu** is currently an Associate Professor with **Southwest University of Science and Technology**, affiliated with the **Key Laboratory of Testing Technology for Manufacturing Process, Ministry of Education**. He received his Ph.D. degree in mechanical engineering with the College of Mechanical and Vehicle Engineering, Chongqing University, China. In 2025, he was a visiting Ph.D. student with the Department of Mechanical and Materials Engineering, University of Western Ontario, London, ON, Canada. 
+His current research interests include signal processing, dynamics, machinery health monitoring, explainable Intelligent fault diagnosis (IFD), and equipment operation and maintenance (O&M).
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+For a list of my publications, please visit my [Google Scholar]({{ site.author.googlescholar }}) or [ResearchGate]({{ site.author.researchgate }}) profile.
+
+## Research Interests
+
+- Adaptive mode decomposition and vibration signal denoising
+- Weak fault feature extraction in bearings and gearboxes
+- Explainable artificial intelligence for machinery fault diagnosis
+- Knowledge-guided neural networks for diagnosis under varying operating conditions
+
+## 💼 Work Experience
+
+- **Associate Professor**, Southwest University of Science and Technology, Mianyang, China
 
 
 # 🔥 News
