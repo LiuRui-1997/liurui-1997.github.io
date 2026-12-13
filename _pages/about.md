@@ -24,10 +24,10 @@ For a list of my publications, please visit my [Google Scholar]({{ site.author.g
 
 ## Research Interests
 
-- Adaptive mode decomposition and vibration signal denoising
-- Weak fault feature extraction in bearings and gearboxes
-- Explainable artificial intelligence for machinery fault diagnosis
-- Knowledge-guided neural networks for diagnosis under varying operating conditions
+- Non-stationary signal processing
+- Machinery health monitoring
+- Explainable intelligent fault diagnosis (IFD) for advanced equipment
+- Equipment operation and maintenance (O&M)
 
 ## 💼 Work Experience
 
@@ -59,8 +59,14 @@ For a list of my publications, please visit my [Google Scholar]({{ site.author.g
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- **Ph.D. in Mechanical Engineering**, Chongqing University, Chongqing, China · Sep 2022 – Jun 2026
+  - **Visiting Ph.D. Student in Mechanical Engineering**, Western University, London, Ontario, Canada · Jan 2025 – Dec 2025  
+    Conducted doctoral research under the supervision of Prof. Min Xia as part of a joint training program.
+
+- **Master’s Degree in Mechanical Engineering**, Chongqing University, Chongqing, China · Sep 2020 – Jun 2022  
+  Admitted by recommendation without the graduate entrance examination (top 2% of the undergraduate cohort).
+
+- **Bachelor’s Degree in Mechanical Design, Manufacturing and Automation**, Southwest University of Science and Technology, Mianyang, China · Sep 2016 – Jun 2020
 
 # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
