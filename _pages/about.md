@@ -59,10 +59,10 @@ For a list of my publications, please visit my [Google Scholar]({{ site.author.g
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 
 # 📖 Educations
-- *2022.09 - 2026.06*  **Ph.D. in Mechanical Engineering**, Chongqing University, Chongqing, China (Supervisor: [Prof. Wenbin Huang]([https://example.com](https://faculty.cqu.edu.cn/WenbinHuang/zh_CN/index/367659/list/index.htm)) and [Prof. Xiaoxi Ding]([https://example.com](https://faculty.cqu.edu.cn/dingxiaoxi/zh_CN/index.htm)))
-  - *2025.01 - 2025.12*  **Visiting Ph.D. Student in Mechanical Engineering**, Western University, London, Ontario, Canada (Supervisor: [Prof. Xia Min]([https://example.com](https://www.eng.uwo.ca/mechanical//faculty/xia_m/index.html)
+- *2022.09 - 2026.06*  **Ph.D. in Mechanical Engineering**, Chongqing University, Chongqing, China (Supervisor: [Prof. Wenbin Huang]([https://example.com](https://faculty.cqu.edu.cn/WenbinHuang/zh_CN/index/367659/list/index.htm) and [Prof. Xiaoxi Ding]([https://example.com](https://faculty.cqu.edu.cn/dingxiaoxi/zh_CN/index.htm))
+  - *2025.01 - 2025.12*  **Visiting Ph.D. Student in Mechanical Engineering**, Western University, London, Ontario, Canada (Supervisor: [Prof. Xia Min](https://www.eng.uwo.ca/mechanical//faculty/xia_m/index.html)
 
-- *2020.09 - 2022.06*  **Master’s Degree in Mechanical Engineering**, Chongqing University, Chongqing, China (Supervisor: [Prof. Xiaoxi Ding]([https://example.com](https://faculty.cqu.edu.cn/dingxiaoxi/zh_CN/index.htm))
+- *2020.09 - 2022.06*  **Master’s Degree in Mechanical Engineering**, Chongqing University, Chongqing, China (Supervisor: [Prof. Xiaoxi Ding]([https://example.com](https://faculty.cqu.edu.cn/dingxiaoxi/zh_CN/index.htm)
 
 - *2016.09 - 2020.06*  **Bachelor’s Degree in Mechanical Design, Manufacturing and Automation**, Southwest University of Science and Technology, Mianyang, China
 
