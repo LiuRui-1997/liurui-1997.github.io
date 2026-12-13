@@ -31,7 +31,7 @@ For a list of my publications, please visit my [Google Scholar]({{ site.author.g
 
 ## 💼 Work Experience
 
-- **Associate Professor**, Southwest University of Science and Technology, Mianyang, China
+- *2026.07 - Present* **Associate Professor**, Southwest University of Science and Technology, Mianyang, China
 
 
 # 🔥 News
